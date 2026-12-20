@@ -1,0 +1,10 @@
+{
+  "name": "gp_blocker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension that blocks the local GlobalProtect SAML tab opened after logout.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
