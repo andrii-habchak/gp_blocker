@@ -8,8 +8,9 @@
 <body>
   <header>
     <h1>GP Blocker</h1>
-    <label class="switch">
-      <input type="checkbox" id="enabled">
+    <label class="switch" title="Block the GlobalProtect login tab">
+      <input type="checkbox" id="enabled" role="switch">
+      <span class="slider"></span>
       <span id="enabledLabel">Off</span>
     </label>
   </header>
@@ -20,7 +21,8 @@
   </p>
 
   <section>
-    <label><input type="checkbox" id="capture"> Capture mode (log new-tab URLs, do not block)</label>
+    <label><input type="checkbox" id="capture"> Capture mode</label>
+    <p class="hint">Records the URLs of tabs opened by other apps, such as GlobalProtect, so you can see where they redirect. It only logs; blocking follows the switch above.</p>
     <p class="hint">Shortcut: <code id="shortcut">not set</code>
       <button id="openShortcuts" type="button">Change</button></p>
   </section>
