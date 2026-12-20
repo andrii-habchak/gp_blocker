@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GP Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>GP Blocker</h1>
+    <label class="switch">
+      <input type="checkbox" id="enabled">
+      <span id="enabledLabel">Off</span>
+    </label>
+  </header>
+
+  <p id="fileWarning" class="warn" hidden>
+    File access is off. Enable "Allow access to file URLs" in the extension details, or blocking will not work.
+    <button id="openDetails" type="button">Open details</button>
+  </p>
+
+  <section>
+    <label><input type="checkbox" id="capture"> Capture mode (log new-tab URLs, do not block)</label>
+    <p class="hint">Shortcut: <code id="shortcut">not set</code>
+      <button id="openShortcuts" type="button">Change</button></p>
+  </section>
+
+  <section>
+    <h2>Log <button id="clearLog" type="button">Clear</button></h2>
+    <ul id="log"></ul>
+  </section>
+
+  <details>
+    <summary>Fallback patterns</summary>
+    <p class="hint">One regular expression per line, matched case-insensitively against the full URL. Blocked tabs are closed while the extension is on.</p>
+    <textarea id="fallback" rows="4" spellcheck="false"></textarea>
+    <button id="saveFallback" type="button">Save</button>
+    <span id="fallbackStatus" class="hint"></span>
+  </details>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
